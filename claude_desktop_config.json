@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "memory": {
+      "command": "/usr/bin/python3",
+      "args": ["/home/mythos/repos/memory-mcp/memory_mcp.py"]
+    }
+  }
+}
